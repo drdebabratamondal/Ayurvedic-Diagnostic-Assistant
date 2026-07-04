@@ -168,6 +168,7 @@ def create_pdf(diagnosis):
         
     return bytes(pdf.output())
 
+st.set_page_config(page_title="Ayurvedic Diagnostic Assistant", layout="wide")
 st.markdown("<h1 style='text-align:center; color:#3a5a40;'>🕉️ Ayurvedic Diagnostic Assistant ✨</h1>", unsafe_allow_html=True)
 st.markdown("<div style='text-align:center; margin-bottom:20px; font-size: 1.1em;'>🌿 Combining Ancient Wisdom with Modern AI 🤖<br><br>Enter the patient's symptoms in detail for a comprehensive Ayurvedic analysis.</div>", unsafe_allow_html=True)
 
